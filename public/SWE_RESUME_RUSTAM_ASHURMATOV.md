@@ -6,7 +6,7 @@ Tashkent, Uzbekistan (UTC+5) | [rr.ashurmatov.21@gmail.com](mailto:rr.ashurmatov
 
 ## Summary
 
-Full-stack engineer with **5+ years** at startups, mostly remote for US and EU teams, strongest on **backend**, **data and payments**, with **React/Next.js** and **React Native** on the **front end**. On a 5-person team at a US music-tech startup, owned the backend, payments and AWS data pipeline for two products; cut a 1M-artist pipeline from **9 days to 7 hours** and roughly halved its data-provider bill.
+I'm a full-stack engineer with **5+ years** at early-stage startups, mostly working remotely with US and EU teams. I've spent the last **3+ years** on a small team building **two products**, owning everything from frontend and backend architecture to infrastructure, data pipelines, **payments and payouts**. I've worked with **AI coding agents** daily since Claude 3.5 Sonnet. I use them to build and test software, run evals, and **formally verify code** when appropriate. I average 5–10 billion tokens a month.
 
 ## Experience
 
